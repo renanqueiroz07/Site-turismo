@@ -1,0 +1,419 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, sans-serif;
+
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+
+
+
+    header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100vw;
+        height: 60rem;
+        position: relative;
+        background: url(IMG/Fundo-hero\ 02.png) center/cover no-repeat;
+        color: #fff;
+        z-index: 1;
+
+        nav {
+            position: fixed;
+            top: 0;
+            z-index: 99;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100vw;
+            height: 4rem;
+            padding: 16px 2rem;
+            background: rgba(0, 0, 0, 0.4);
+
+
+            .container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                height: 4rem;
+                width: 80%;
+
+                .logo img {
+                    width: 4rem;
+
+                }
+
+                .menu {
+                    display: flex;
+                    justify-content: space-evenly;
+                    gap: 4rem;
+                    list-style: none;
+
+                    a {
+                        color: #fff;
+                        text-decoration: none;
+                        font-size: larger;
+
+
+                    }
+
+                }
+
+                .btn-entrar {
+                    text-decoration: none;
+                    color: #fff;
+                    border: 1px solid #fff;
+                    padding: 8px 1rem;
+                    border-radius: 4px;
+
+                }
+
+                .btn-entrar:hover {
+                    background: rgba(255, 255, 255, 0.2);
+
+                }
+
+
+
+            }
+
+        }
+
+        .hero {
+
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+            width: 80%;
+            padding: 0 2rem;
+
+            h1 {
+                font-size: 3rem;
+            }
+
+            .sonho {
+                max-width: 43rem;
+
+                p {
+                    font-size: 1.2rem;
+                    line-height: 1.5;
+                    opacity: 0.9;
+                }
+            }
+
+            .btn-principal {
+                text-decoration: none;
+                background: rgba(0, 38, 102, 0.8);
+                padding: 0.75rem 1.5rem;
+                border: none;
+                border-radius: 4px;
+                color: #fff;
+                font-weight: 500;
+                transition: background 0.3s;
+                cursor: pointer;
+            }
+
+            .btn-principal:hover {
+                background-color: rgba(48, 82, 141, 0.8);
+
+
+            }
+
+
+        }
+    }
+
+    main {
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        .container {
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sessao-cards {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+            padding: 200px 0;
+
+
+        }
+
+        .txt-card {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+
+            h4{
+                font-size: 20px;
+            }
+            h2{
+                font-size: 60px;
+            }
+        }
+
+        .container-cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            width: 80%;
+
+            .card{
+                width: 250px;
+                height: 300px;
+                box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+                border-radius: 15px;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: center;
+                padding-bottom: 20px;
+                background-color: #fff;
+                transition: all 0.5s ease-in-out;
+            
+
+
+                img{
+                    width: 100%;
+                    height: 70%;
+                }
+
+                p{
+                    font-size: medium;
+
+                }
+
+                button{
+                    background-color: rgb(4, 4, 126) ;
+                    color: #fff;
+                    padding: 12px 25px;
+                    border-radius: 30px;
+                }
+
+                button:hover{
+                    cursor: pointer;
+                    background-color: rgb(33, 60, 180);
+                }
+
+
+            }
+
+            .card:hover{
+                transform: scale(1.2);
+            }
+        }
+
+        #video {
+
+            width: 100vw;
+            height: 38rem;
+            position: relative;
+
+            .backgroud-section {
+                width: 100vw;
+                height: 100%;
+                position: absolute;
+                z-index: 0;
+            }
+
+            video {
+                width: 99vw;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+
+            }
+
+            .box {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                padding: 3%;
+                width: 180%;
+                height: 100%;
+                position: relative;
+                z-index: 1;
+                color: #fff;
+                background: rgba(0, 0, 0, 0.5);
+            }
+
+            .conteudo {
+                display: flex;
+                flex-direction: column;
+                gap: 3rem;
+                width: 40%;
+
+                h2 {
+                    font-size: 2.8rem;
+                }
+
+                p {
+                    line-height: 1.5rem;
+                }
+
+                .btn-principal {
+                    text-decoration: none;
+                    background: rgba(0, 38, 102, 0.8);
+                    padding: 0.75rem 1.5rem;
+                    border: none;
+                    border-radius: 4px;
+                    color: #fff;
+                    font-weight: 500;
+                    transition: background 0.3s;
+                    cursor: pointer;
+                }
+
+                .btn-principal:hover {
+                    background-color: rgba(48, 82, 141, 0.8);
+                    /* Efeito hover para chamar atenção */
+
+
+                }
+            }
+
+            
+        }
+        
+        .secao-plane {
+
+            padding: 80px;
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+
+
+
+            
+            .img-aviao{
+                /* position: absolute; */
+                
+                img{
+                    
+                    top:50%;
+                    left: 0;
+                    transform: translate(0,-50%);
+                    transition: all 3s ease-in-out;
+                    position: absolute;
+
+                }
+
+                
+            }
+            
+            
+            
+            
+        }
+        
+        .secao-plane:hover{
+            .img-aviao{
+
+
+                img{
+        
+                    transform: scale(2);
+                    top: -400px;
+                    right: 0px;
+                    transform: translate(400px , 0);
+                }
+            }
+            
+        }
+        
+        
+
+
+
+    }
+
+
+    footer{
+
+    background: url(IMG/Fundo-hero\ 02.png) center/cover no-repeat;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 0;
+
+    .conteudo-rodape{
+        width: 80%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .logo-rodape{
+             
+            width: 150px;
+            height: 150px;
+
+            img{
+                width: 100%;
+                height: 100%;
+            }
+
+        }
+
+        .links-rodape{
+            gap: 10px;
+            display: flex;
+            flex-direction: column;
+
+            .colunas-links{
+                display: flex;
+                gap: 50px;
+
+                ul{
+                    list-style: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    a{
+                        color: #fff;
+                        text-decoration: none;
+
+                    }
+                }
+
+            }
+        }
+
+        .contato-rodape{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+    }
+
+    hr{
+        width: 100%;
+    }
+
+
+
+
+    }
+}
